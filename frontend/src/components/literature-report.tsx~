@@ -1,0 +1,242 @@
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { 
+  BarChart, LineChart, PieChart, 
+  Bar, Line, Pie, 
+  XAxis, YAxis, CartesianGrid, Tooltip, Legend, 
+  ResponsiveContainer, Cell 
+} from "recharts";
+import { 
+  BookOpen, TrendingUp, Award, Layers, AlertTriangle, 
+  ZoomIn, ChevronRight, BarChart2, PieChart as PieChartIcon, 
+  LineChart as LineChartIcon, CheckCircle2
+} from "lucide-react";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/card";
+import { Button } from "./ui/button";
+import { Badge } from "./ui/badge";
+
+const COLORS = [
+  "#FF6384", "#36A2EB", "#FFCE56", "#4BC0C0", "#9966FF",
+  "#FF9F40", "#8AC926", "#1982C4", "#6A4C93", "#FFC857"
+];
+
+export default function LiteratureReport({ reportData }) {
+  const [activeTab, setActiveTab] = useState("overview");
+  const [expandedMaterial, setExpandedMaterial] = useState(null);
+  const [expandedSection, setExpandedSection] = useState(null);
+  
+  // Prepare chart data from the report data
+  const { analysis, visualizations } = reportData;
+  
+  // Format performance data for chart
+  const performanceData = visualizations.performance_data.labels.map((label, index) => ({
+    name: label,
+    capacity: visualizations.performance_data.datasets[0].data[index],
+    retention: visualizations.performance_data.datasets[1].data[index],
+  }));
+  
+  // Format topic distribution data for pie chart
+  const topicData = visualizations.topic_distribution.labels.map((label, index) => ({
+    name: label,
+    value: visualizations.topic_distribution.datasets[0].data[index],
+  }));
+  
+  // Format trend data for line chart
+  const trendData = visualizations.trend_data.labels.map((label, index) => ({
+    year: label || 2023,
+    papers: visualizations.trend_data.datasets[0].data[index],
+  }));
+  
+  // Format challenges impact data for bar chart
+  const challengesData = analysis.charts.challenges_impact.labels.map((label, index) => ({
+    name: label,
+    impact: analysis.charts.challenges_impact.data[index] * 10, // Scale for visualization
+  }));
+
+  return (
+    <div className="w-full space-y-6">
+      {/* Summary Header */}
+      <div className="bg-gradient-to-r from-blue-500 to-blue-700 text-white p-6 rounded-lg shadow-lg">
+        <div className="flex items-center mb-4">
+          <BookOpen className="h-8 w-8 mr-3" />
+          <h2 className="text-2xl font-bold">Literature Analysis Summary</h2>
+        </div>
+        <p className="text-lg mb-4">{analysis.summary.overview}</p>
+        <div className="flex flex-wrap gap-2 mt-3">
+          {analysis.trends.map((trend, index) => (
+            <Badge key={index} variant="outline" className="bg-blue-600 text-white border-white">
+              {trend}
+            </Badge>
+          ))}
+        </div>
+      </div>
+
+      {/* Navigation Tabs */}
+      <Tabs 
+        defaultValue="overview" 
+        value={activeTab} 
+        onValueChange={setActiveTab}
+        className="w-full"
+      >
+        <TabsList className="grid grid-cols-5 w-full">
+          <TabsTrigger value="overview" className="flex items-center gap-2">
+            <BookOpen className="h-4 w-4" /> Overview
+          </TabsTrigger>
+          <TabsTrigger value="materials" className="flex items-center gap-2">
+            <Layers className="h-4 w-4" /> Materials
+          </TabsTrigger>
+          <TabsTrigger value="performance" className="flex items-center gap-2">
+            <Award className="h-4 w-4" /> Performance
+          </TabsTrigger>
+          <TabsTrigger value="trends" className="flex items-center gap-2">
+            <TrendingUp className="h-4 w-4" /> Trends
+          </TabsTrigger>
+          <TabsTrigger value="challenges" className="flex items-center gap-2">
+            <AlertTriangle className="h-4 w-4" /> Challenges
+          </TabsTrigger>
+        </TabsList>
+
+        {/* Overview Tab */}
+        <TabsContent value="overview" className="space-y-4 mt-4">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center">
+                <CheckCircle2 className="h-5 w-5 mr-2 text-green-500" /> Key Findings
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <ul className="space-y-3">
+                {analysis.summary.key_findings.map((finding, index) => (
+                  <motion.li 
+                    key={index}
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: index * 0.1 }}
+                    className="flex items-start"
+                  >
+                    <div className="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center mr-3">
+                      {index + 1}
+                    </div>
+                    <p>{finding}</p>
+                  </motion.li>
+                ))}
+              </ul>
+            </CardContent>
+          </Card>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <Card>
+              <CardHeader>
+                <CardTitle>Performance Analysis</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p>{analysis.summary.performance_analysis}</p>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardHeader>
+                <CardTitle>Applications</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p>{analysis.summary.applications}</p>
+              </CardContent>
+            </Card>
+          </div>
+          
+          <Card>
+            <CardHeader>
+              <CardTitle>Future Trends</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p>{analysis.summary.future_trends}</p>
+            </CardContent>
+          </Card>
+          
+          <div className="mt-6">
+            <h3 className="text-lg font-medium mb-4">Visual Overview</h3>
+            <div className="bg-slate-50 p-4 rounded-lg border">
+              <ResponsiveContainer width="100%" height={300}>
+                <PieChart>
+                  <Pie
+                    data={topicData}
+                    cx="50%"
+                    cy="50%"
+                    labelLine={false}
+                    outerRadius={100}
+                    fill="#8884d8"
+                    dataKey="value"
+                    label={({ name }) => name}
+                  >
+                    {topicData.map((entry, index) => (
+                      <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
+                    ))}
+                  </Pie>
+                  <Tooltip formatter={(value, name) => [value, name]} />
+                  <Legend />
+                </PieChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+        </TabsContent>
+        
+        {/* Materials Tab */}
+        <TabsContent value="materials" className="space-y-6 mt-4">
+          <h3 className="text-xl font-bold mb-4">Key Materials Analysis</h3>
+          
+          <div className="space-y-4">
+            {analysis.materials.map((material, index) => (
+              <motion.div 
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: index * 0.1 }}
+              >
+                <Card className="overflow-hidden">
+                  <CardHeader 
+                    className="bg-slate-50 cursor-pointer"
+                    onClick={() => setExpandedMaterial(expandedMaterial === index ? null : index)}
+                  >
+                    <CardTitle className="flex items-center justify-between">
+                      <span className="flex items-center">
+                        <div className="h-4 w-4 rounded-full mr-3" style={{ backgroundColor: COLORS[index % COLORS.length] }}></div>
+                        {material.name}
+                      </span>
+                      <ChevronRight 
+                        className={`h-5 w-5 transition-transform ${expandedMaterial === index ? 'rotate-90' : ''}`} 
+                      />
+                    </CardTitle>
+                  </CardHeader>
+                  
+                  <AnimatePresence>
+                    {expandedMaterial === index && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: 'auto', opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3 }}
+                      >
+                        <CardContent className="pt-4">
+                          <div className="space-y-4">
+                            <div>
+                              <h4 className="text-sm font-semibold text-muted-foreground mb-1">Key Properties</h4>
+                              <p>{material.key_properties}</p>
+                            </div>
+
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                              <div>
+                                <h4 className="text-sm font-semibold text-muted-foreground mb-1">Advantages</h4>
+                                <p>{material.advantages}</p>
+                              </div>
+
+                              <div>
+                                <h4 className="text-sm font-semibold text-muted-foreground mb-1">Challenges</h4>
+                                <p>{material.challenges}</p>
+                              </div>
+                            </div>
+                          </div>
+                        </CardContent>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>

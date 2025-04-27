@@ -1,0 +1,113 @@
+[
+    {
+        "Id": 0,
+        "Title": "Evolution of Local Structural Ordering and Chemical Distribution upon Delithiation of a Rock Salt\u2013Structured Li1.3Ta0.3Mn0.4O2 Cathode",
+        "Abs": "Lithium-rich disordered rock-salt oxides have attracted great interest owing to their promising performance as Li-ion battery cathodes. While experimental and theoretical efforts are critical in advancing this class of materials, a fundamental understanding of key property changes upon Li extraction is largely missing. In the present study, single-crystal synthesis of a new disordered rock-salt cathode material, Li1.3Ta0.3Mn0.4O2 (LTMO), and its use as a model compound to inves-tigate Li concentration\u2013driven evolution of local cationic ordering, charge com-pensation, and chemical distribution are reported. Through the combined use of 2D and 3D X-ray nanotomography, it is shown that Li removal accompanied by oxygen oxidation is correlated with the development of morphological defects such as particle cracking. Chemical heterogeneity, quantified by subparticle level distribution of Mn valence state, is minimal during Mn redox, which drastically increases upon the formation of cracks during oxygen redox. Density functional theory and bond valence sum mismatch calculations reveal the presence of local short-range ordering in the pristine oxide, which gradually disappears along with the extraction of Li. The study suggests that with cycling the transfor-mation into true cation\u2013disordered state can be expected, which likely impacts the voltage profile and obtainable energy density of the oxide cathodes.",
+        "Date": "2018",
+        "Authors": "Wang Hay Kan, Chenxi Wei, Dongchang Chen, Tao Bo, Bao-Tian Wang, Yan Zhang, Yangchao Tian, Jun-Sik Lee, Yijin Liu",
+        "Journal": "Advanced Functional Materials",
+        "path":"01.pdf",
+        "from_now": 7
+    },
+    {
+        "Id": 1,
+        "Title": "Tuning Anionic Redox Activity and Reversibility  for a High-Capacity Li-Rich Mn-Based Oxide Cathode via  an Integrated Strategy",
+        "Abs": "When fabricating Li-rich layered oxide cathode materials, anionic redox chemistry plays a critical role in achieving a large specific capacity. Unfortunately, the release of lattice oxygen at the surface impedes the reversibility of the anionic redox reaction, which induces a large irreversible capacity loss, inferior thermal stability, and voltage decay. Therefore, methods for improving the anionic redox constitute a major challenge for the application of high-energy-density Li-rich Mn-based cathode materials. Herein, to enhance the oxygen redox activity and reversibility in Co-free Li-rich Mn-based Li1.2Mn0.6Ni0.2O2 cathode materials by using an integrated strategy of Li2SnO3 coating-induced Sn doping and spinel phase formation during synchronous lithiation is proposed. As an Li+ conductor, a Li2SnO3 nanocoating layer protects the lattice oxygen from exposure at the surface, thereby avoiding irreversible oxidation. The synergy of the formed spinel phase and Sn dopant not only improves the anionic redox activity, reversibility, and Li+ migration rate but also decreases Li/Ni mixing. The 1% Li2SnO3-coated Li1.2Mn0.6Ni0.2O2 delivers a capacity of more than 300\u00a0mAh\u00a0g\u22121 with 92% Coulombic efficiency. Moreover, improved thermal stability and voltage retention are also observed. This synergic strategy may provide insights for understanding and designing new high-performance materials with enhanced reversible anionic redox and stabilized surface lattice oxygen.",
+        "Date": "2018",
+        "Authors":"Qingyuan Li, Dong Zhou, Lijuan Zhang, De Ning, Zhenhua Chen, Zijian Xu, Rui Gao",
+        "Journal": "Advanced Functional Materials",
+        "path":"02.pdf",
+        "from_now": 7
+    },
+    {
+        "Id": 2,
+        "Title": "Simultaneously Dual Modification of Ni-Rich Layered Oxide\u00a0Cathode for High-Energy Lithium-Ion Batteries",
+        "Abs": "A critical challenge in the commercialization of layer-structured Ni-rich materials is the fast capacity drop and voltage fading due to the interfacial instability and bulk structural degradation of the cathodes during battery operation. Herein, with the guidance of theoretical calculations of migration energy difference between La and Ti from the surface to the inside of LiNi0.8Co0.1Mn0.1O2, for the first time, Ti-doped and La4NiLiO8-coated LiNi0.8Co0.1Mn0.1O2 cathodes are rationally designed and prepared, via a simple and convenient dual-modification strategy of synchronous synthesis and in situ modification. Impressively, the dual modified materials show remarkably improved electrochemical performance and largely suppressed voltage fading, even under exertive operational conditions at elevated temperature and under extended cutoff voltage. Further studies reveal that the nanoscale structural degradation on material surfaces and the appearance of intergranular cracks associated with the inconsistent evolution of structural degradation at the particle level can be effectively suppressed by the synergetic effect of the conductive La4NiLiO8 coating layer and the strong Ti\ue0c6O bond. The present work demonstrates that our strategy can simultaneously address the two issues with respect to interfacial instability and bulk structural degradation, and it represents a significant progress in the development of advanced cathode materials for high-performance lithium-ion batteries.",
+        "Date": "2018",
+        "Authors":"Huiping Yang, Hong-Hui Wu, Mingyuan Ge, Lingjun Li,* Yifei Yuan, Qi Yao, Jie Chen, Lingfeng Xia",
+        "Journal": "Advanced Functional Materials",
+        "path":"03.pdf",
+
+        "from_now": 7
+    },
+    {
+        "Id": 3,
+        "Title": "Porous SnO2/C Nano\ufb01ber Anodes and LiFePO4/C Nano\ufb01berCathodes with a Wrinkle Structure for Stretchable LithiumPolymer Batteries with High Electrochemical Performance",
+        "Abs": "Stretchable lithium batteries have attracted considerable attention ascomponents in future electronic devices, such as wearable devices, sensors,and body-attachment healthcare devices. However, several challenges stillexist in the bid to obtain excellent electrochemical properties for stretchablebatteries. Here, a unique stretchable lithium full-cell battery is designed using1D nano\ufb01ber active materials, stretchable gel polymer electrolyte, and wrinklestructure electrodes. A SnO2/C nano\ufb01ber anode and a LiFePO4/C nano\ufb01bercathode introduce meso- and micropores for lithium-ion di\ufb00usion andelectrolyte penetration. The stretchable full-cell consists of an elasticpoly(dimethylsiloxane) (PDMS) wrapping \ufb01lm, SnO2/C and LiFePO4/Cnano\ufb01ber electrodes with a wrinkle structure \ufb01xed on the PDMS wrapping\ufb01lm by an adhesive polymer, and a gel polymer electrolyte. The speci\ufb01ccapacity of the stretchable full-battery is maintained at 128.3 mAh g\u22121",
+        "Date": "2020",
+        "Authors":"O. Hyeon Kwon, Jang Hyeok Oh, Bobae Gu, Min Su Jo, Se Hwan Oh, Yun Chan Kang,Jae-Kwang Kim,* Sang Mun Jeong",
+        "Journal": "Advanced Functional Materials",
+        "path":"10.1002_advs.202001358.pdf",
+        "from_now": 5
+    },
+    {
+        "Id": 4,
+        "Title": "Mn-Substituted Tunnel-Type Polyantimonic Acid Con\ufb01ned ina Multidimensional Integrated Architecture EnablingSuperfast-Charging Lithium-Ion Battery Anodes",
+        "Abs": "Given the inherent features of open tunnel-like pyrochlore crystal frameworksand pentavalent antimony species, polyantimonic acid (PAA) is an appealingconversion/alloying-type anode material with fast solid-phase ionic di\ufb00usionand multielectron reactions for lithium-ion batteries. Yet, enhancing theelectronic conductivity and structural stability are two key issues in exploitinghigh-rate and long-life PAA-based electrodes. Herein, these challenges areaddressed by engineering a novel multidimensional integrated architecture,which consists of 0D Mn-substituted PAA nanocrystals embedded in 1D tubu-lar graphene scrolls that are co-assembled with 2D N-doped graphene sheets.The integrated advantages of each subunit synergistically establish a robustand conductive 3D electrode framework with omnidirectional electron/iontransport network. Computational simulations combined with experimentsreveal that the partial-substitution of H3O+ by Mn2+ into the tunnel sites ofPAA can regulate its electronic structure to narrow the bandgap with increasedintrinsic electronic conductivity and reduce the Li+ di\ufb00usion barrier. Allabove merits enable improved reaction kinetics, adaptive volume expansion,and relieved dissolution of active Mn2+/Sb5+ species in the electrodematerials, thus exhibiting ultrahigh rate capacity (238 mAh g\u22121 at 30.0 A g\u22121),superfast-charging capability (fully charged with 56% initial capacityfor \u224817 s at 80.0 A g\u22121) and durable cycling performance (over 1000 cycles).",
+        "Date": "2020",
+        "Authors":"Boya Wang, Yunhong Wei, Haoyu Fang, Xiaoling Qiu, Qiaobao Zhang, Hao Wu,*Qian Wang, Yun Zhang",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202002866.pdf",
+        "from_now": 5
+    },
+    {
+        "Id": 5,
+        "Title": "Promoting the Reversible Oxygen Redox Reaction ofLi-Excess Layered Cathode Materials with Surface VanadiumCation Doping",
+        "Abs": "Li-excess layered cathode (LLC) materials have a high theoretical speci\ufb01ccapacity of 250 mAh g\u22121 induced by transition metal (cationic) and oxygen(anionic) redox activity. Especially, the oxygen redox reaction related to theactivation of the Li2MnO3 domain plays the crucial role of providing a highspeci\ufb01c capacity. However, it also induces an irreversible oxygen release andaccelerates the layered-to-spinel phase transformation and capacity fading.Here, it is shown that surface doping of vanadium (V5+) cations into LLCmaterial suppresses both the irreversible oxygen release and undesirablephase transformation, resulting in the improvement of capacity retention. TheV-doped LLC shows a high discharge capacity of 244.3 \u00b1 0.8 mAh g\u22121 with92% retention after 100 cycles, whereas LLC delivers 233.6 \u00b1 1.1 mAh g\u22121",
+        "Date": "2020",
+        "Authors":"Yongju Lee, Jaewook Shin, Hyeonmuk Kang, Daehee Lee, Tae-Hee Kim,Young-Kyun Kwon",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202003013.pdf",
+        "from_now": 5
+    },
+    {
+        "Id": 6,
+        "Title": "Zn2+\u2013Imidazole Coordination Crosslinks for ElasticPolymeric Binders in High-Capacity Silicon Electrodes",
+        "Abs": "Recent research has built a consensus that the binder plays a key role in theperformance of high-capacity silicon anodes in lithium-ion batteries. Theseanodes necessitate the use of a binder to maintain the electrode integrityduring the immense volume change of silicon during cycling. Here,Zn2+\u2013imidazole coordination crosslinks that are formed to carboxymethylcellulose backbones in situ during electrode fabrication are reported. Therecoverable nature of Zn2+\u2013imidazole coordination bonds and the \ufb02exibility ofthe poly(ethylene glycol) chains are jointly responsible for the high elasticity ofthe binder network. The high elasticity tightens interparticle contacts andsustains the electrode integrity, both of which are bene\ufb01cial for long-termcyclability. These electrodes, with their commercial levels of areal capacities,exhibit superior cycle life in full-cells paired with LiNi0.8Co0.15Al0.05O2cathodes. The present study underlines the importance of highly reversiblemetal ion-ligand coordination chemistries for binders intended for highcapacity alloying-based electrodes.",
+        "Date": "2020",
+        "Authors":"Jaemin Kim, Kiho Park, Yunshik Cho, Hyuksoo Shin, Sungchan Kim, Kookheon Char",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202004290.pdf",
+        "from_now": 5
+    },
+    {
+        "Id": 7,
+        "Title": "Recent Advance in Ionic-Liquid-Based Electrolytes forRechargeable Metal-Ion Batteries",
+        "Abs": "From basic research to industry process, battery energy storage systems haveplayed a great role in the informatization, mobility, and intellectualization ofmodern human society. Some potential systems such as Li, Na, K, Mg, Zn,and Al secondary batteries have attracted much attention to maintain socialprogress and sustainable development. As one of the components inbatteries, electrolytes play an important role in the upgrade and breakthroughof battery technology. Since room-temperature ionic liquids (ILs) feature highconductivity, non\ufb02ammability, nonvolatility, high thermal stability, and wideelectrochemical window, they have been widely applied in various batterysystems and show great potential in improving battery stability, kineticsperformance, energy density, service life, and safety. Thus, it is a right time tosummarize these progresses. In this review, the composition andclassi\ufb01cation of various ILs and their recent applications as electrolytes indiverse metal-ion batteries (Li, Na, K, Mg, Zn, Al) are outlined to enhance thebattery performances.",
+        "Date": "2020",
+        "Authors":"Wenjun Zhou, Meng Zhang, Xiangyue Kong, Weiwei Huang",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202004490.pdf",
+        "from_now": 5
+    },
+    {
+        "Id": 8,
+        "Title": "Boosting the Oxidative Potential of PolyethyleneGlycol-Based Polymer Electrolyte to 4.36 V by SpatiallyRestricting Hydroxyl Groups for High-Voltage FlexibleLithium-Ion Battery Applications",
+        "Abs": "Cross-linked polyethylene glycol-based resin (c-PEGR) is constructed by aring-opening reaction of polyethylene glycol diglycidyl ether (PEGDE) withepoxy groups and polyether amine (PEA) with amino groups. By con\ufb01ning thehydroxyl groups with inferior oxidative stability to the c-PEGR backbone, theoxidation potential of the PEG-based polymer material with reduced reactivityis boosted to 4.36 V. The c-PEGR based gel electrolyte shows excellent\ufb02exibility, lithium-ion transport, lithium compatibility, and enhanced oxidationstability, and is successfully applied to a 4.35 V lithium cobaltate(LCO)||lithium (Li) battery system. A quasi-static linear scanning voltammetry(QS-LSV) method is proposed for the \ufb01rst time to accurately measure theoxidation potential and electrochemical stability window of materials with lowconductivities such as polymers, which possesses the advantages of highaccuracy and short test time. This work provides new insights and researchtechniques for selecting polymer electrolytes for high-voltage \ufb02exiblelithium-ion batteries (LIBs).",
+        "Date": "2021",
+        "Authors":"Zhenhan Fang, Yufeng Luo, Haitao Liu, Zixin Hong, Hengcai Wu, Fei Zhao, Peng Liu,Qunqing Li, Shoushan Fan, Wenhui Duan",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202100736.pdf",
+        "from_now": 4
+    },
+    {
+        "Id": 9,
+        "Title": "Multiscale Understanding of Covalently FixedSulfur\u2013Polyacrylonitrile Composite as Advanced Cathode forMetal\u2013Sulfur Batteries",
+        "Abs": "Metal\u2013sulfur batteries (MSBs) provide high speci\ufb01c capacity due to thereversible redox mechanism based on conversion reaction that makes thisbattery a more promising candidate for next-generation energy storagesystems. Recently, along with elemental sulfur (S8), sulfurized polyacrylonitrile(SPAN), in which active sulfur moieties are covalently bounded to carbonbackbone, has received signi\ufb01cant attention as an electrode material.Importantly, SPAN can serve as a universal cathode with minimizedmetal\u2013polysul\ufb01de dissolution because sulfur is immobilized through covalentbonding at the carbon backbone. Considering these unique structural features,SPAN represents a new approach beyond elemental S8 for MSBs. However,the development of SPAN electrodes is in its infancy stage compared toconventional S8 cathodes because several issues such as chemical structure,attached sulfur chain lengths, and over-capacity in the \ufb01rst cycle remainunresolved. In addition, physical, chemical, or speci\ufb01c treatments are requiredfor tuning intrinsic properties such as sulfur loading, porosity, andconductivity, which have a pivotal role in improving battery performance. Thisreview discusses the fundamental and technological discussions on SPANsynthesis, physicochemical properties, and electrochemical performance inMSBs. Further, the essential guidance will provide research directions onSPAN electrodes for potential and industrial applications of MSBs.",
+        "Date": "2021",
+        "Authors":"Mohammad Shamsuddin Ahmed, Suyeong Lee, Marco Agostini, Min-Gi Jeong,Hun-Gi Jung, Jun Ming, Yang-Kook Sun",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202101123.pdf",
+        "from_now": 4
+    },
+    {
+        "Id": 10,
+        "Title": "Probing Mechanistic Insights into Highly E\ufb03cient LithiumStorage of C60 Fullerene Enabled via Three-Electron-RedoxChemistry",
+        "Abs": "Renewable organic cathodes with abundant elements show promise forsustainable rechargeable batteries. Herein, for the \ufb01rst time, utilizing C60fullerene as organic cathode for room-temperature lithium-ion battery isreported. The C60 cathode shows robust electrochemical performancepreferably in ether-based electrolyte. It delivers discharge capacity up to120 mAh g\u22121 and speci\ufb01c energy exceeding 200 Wh kg\u22121 with high initialCoulombic e\ufb03ciency of 91%. The as-fabricated battery holds a capacity of90 mAh g\u22121 after 50 cycles and showcases remarkable rate performance with77 mAh g\u22121 retained at 500 mA g\u22121. Noteworthily, three couples of unusual\ufb02at voltage plateaus recur at \u22482.4, 1.7, and 1.5 V, respectively.Di\ufb00usion-dominated three-electron-redox reactions are revealed by cyclicvoltammogram and plateau capacities. Intriguingly, it is for the \ufb01rst timeunveiled by in situ X-ray di\ufb00raction (XRD) that the C60 cathode underwentthree reversible phase transitions during lithiation/delithiation process,except for the initial discharge when irreversible polymerization in betweenC60 nanoclusters existed as suggested by the characteristic irreversible peakshifts in both in situ XRD pattern and in situ Raman spectra. Cs-correctedtransmission electron microscope corroborated these phase evolutions.Importantly, delithiation potentials derived from density-functional-theorysimulation based on proposed phase structures qualitatively consists withexperimental ones.",
+        "Date": "2021",
+        "Authors":"Haifa Qiu, Jing Wan, Junxian Zhang, Xin Wang, Nianji Zhang, Rouxi Chen, Yu Xia,Li Huang",
+        "Journal" :"Advanced Functional Materials",
+        "path":"10.1002_advs.202101759.pdf",
+        "from_now": 4
+    }
+]
